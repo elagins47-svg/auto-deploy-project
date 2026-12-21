@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дред-цех: дреды и наращивание для мужчин</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Дред-цех</a>
+    <nav><a href="#services">Услуги</a><a href="#works">Работы</a><a href="#master">Мастер</a><a href="#contacts">Контакты</a></nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Мужик, отрасти характер</h1>
+        <p>Заплетаем дреды и наращиваем волосы. Примерь образ прямо тут.</p>
+        <div id="builder">
+          <fieldset><legend>Длина</legend>
+            <label><input type="radio" name="len" value="80" data-price="25000"> Короткие</label>
+            <label><input type="radio" name="len" value="170" data-price="40000" checked> Средние</label>
+            <label><input type="radio" name="len" value="260" data-price="55000"> Длинные</label>
+          </fieldset>
+          <fieldset><legend>Цвет</legend>
+            <label><input type="radio" name="hair" value="#1d1410"> Чёрный</label>
+            <label><input type="radio" name="hair" value="#4a2c1d" checked> Каштан</label>
+            <label><input type="radio" name="hair" value="#c9922e"> Блонд</label>
+            <label><input type="radio" name="hair" value="#e4472b"> Огонь</label>
+          </fieldset>
+          <output id="price"></output>
+        </div>
+      </div>
+      <div id="preview" role="img" aria-label="Мужчина с выбранными дредами"></div>
+    </section>
+    <section id="services">
+      <h2>Услуги</h2>
+      <ul>
+        <li><span>Заплетание из своих волос</span><b>от 25 000 ₸</b></li>
+        <li><span>Наращивание с дредами</span><b>от 40 000 ₸</b></li>
+        <li><span>Коррекция и уход</span><b>от 12 000 ₸</b></li>
+      </ul>
+    </section>
+    <section id="works">
+      <h2>Наши работы</h2>
+      <div class="grid">
+        <figure><img src="/work1.svg" alt="Короткие чёрные дреды"><figcaption>«Ёжик на максималках»</figcaption></figure>
+        <figure><img src="/work2.svg" alt="Средние каштановые дреды"><figcaption>«Классика»</figcaption></figure>
+        <figure><img src="/work3.svg" alt="Длинные светлые дреды"><figcaption>«Золотой лев»</figcaption></figure>
+      </div>
+    </section>
+    <section id="master">
+      <h2>О мастере</h2>
+      <p>Имя Фамилия, мастер по дредам и наращиванию. Подберу длину и толщину под форму лица и объясню, как ухаживать.</p>
+    </section>
+    <section id="contacts">
+      <h2>Записаться</h2>
+      <p>Телефон: <a href="tel:+77000000000">+7 700 000 00 00</a></p>
+      <p>Почта: <a href="mailto:name@example.com">name@example.com</a></p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Дред-цех. Дизайн сайта: Имя Фамилия</footer>
+</body>
+</html>

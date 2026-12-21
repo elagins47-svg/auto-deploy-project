@@ -1,0 +1,33 @@
+:root {
+  --bg: #ffcc33; /* цвет фона: поменяйте для проверки автопубликации */
+  --ink: #1b1b2f;
+  --red: #e4472b;
+  --paper: #fff;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 1.05rem/1.6 Onest, Arial, sans-serif; }
+header, main, footer { width: min(1050px, 100% - 2rem); margin: 0 auto; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1rem 0; border-bottom: 4px solid var(--ink); }
+nav { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+a { color: inherit; }
+header a { text-decoration: none; font-weight: 600; }
+header a:hover { text-decoration: underline; }
+h1, h2, .logo { font-family: 'Dela Gothic One', Impact, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2.1rem, 6vw, 4rem); margin-bottom: 1rem; }
+h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+section { padding: 3.5rem 0; }
+.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; }
+fieldset { border: 0; padding: 0; margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+legend { font-weight: 600; margin-bottom: .4rem; }
+label { border: 2px solid var(--ink); border-radius: 2rem; padding: .3rem .9rem; cursor: pointer; }
+label:has(:checked) { background: var(--ink); color: var(--paper); }
+label:has(:focus-visible) { outline: 3px solid var(--red); }
+input { position: absolute; opacity: 0; }
+output { display: block; margin-top: 1.5rem; font: 1.8rem 'Dela Gothic One', sans-serif; }
+#preview svg, img { display: block; width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 180px 180px 12px 12px; box-shadow: 10px 10px 0 var(--red); }
+ul { list-style: none; padding: 0; }
+li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 3px dotted var(--ink); font-size: 1.25rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2rem; }
+figcaption { margin-top: 1.2rem; font-weight: 600; text-align: center; }
+footer { padding: 2rem 0; border-top: 4px solid var(--ink); }
